@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Recommendations</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 1000;
+      transition: 0.3s;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav.scrolled {
+      background: #90caf9;
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #1565c0;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #1565c0;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0d47a1;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 15px;
+      color: #0d47a1;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      color: #333;
+    }
+
+    /* Recommendations */
+    .anime-section {
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .anime-section h2 {
+      font-size: 35px;
+      margin-bottom: 30px;
+      color: #0d47a1;
+    }
+
+    .anime-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .anime-card {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 20px;
+      border-radius: 15px;
+      transition: transform 0.3s, background 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .anime-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 1);
+    }
+
+    .anime-card i {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #1565c0;
+    }
+
+    .anime-card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #0d47a1;
+    }
+
+    .anime-card p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* Footer */
+    footer {
+      background: #1565c0;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo"><i class="fas fa-dragon"></i> AnimeWorld</div>
+    <ul>
+      <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#recommendations"><i class="fas fa-fire"></i> Top Picks</a></li>
+      <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1><i class="fas fa-star"></i> Welcome to AnimeWorld</h1>
+    <p>Your calm space to explore the best anime recommendations. Relax and discover your next favorite series!</p>
+  </section>
+
+  <!-- Anime Recommendations -->
+  <section class="anime-section" id="recommendations">
+    <h2><i class="fas fa-fire"></i> Top Anime Recommendations</h2>
+    <div class="anime-grid">
+      <div class="anime-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Naruto</h3>
+        <p>A young ninja striving to become the strongest and protect his village.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-skull"></i>
+        <h3>Death Note</h3>
+        <p>A high school student discovers a notebook with deadly powers.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-fist-raised"></i>
+        <h3>One Punch Man</h3>
+        <p>A hero who defeats any opponent with a single punch struggles with boredom.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-dragon"></i>
+        <h3>Dragon Ball Z</h3>
+        <p>Follow Goku and friends as they protect Earth from powerful foes.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-feather"></i>
+        <h3>Demon Slayer</h3>
+        <p>A boy fights demons to protect his sister and restore her humanity.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-anchor"></i>
+        <h3>One Piece</h3>
+        <p>Luffy and his crew sail the seas in search of the ultimate treasure.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-magic"></i>
+        <h3>Fairy Tail</h3>
+        <p>A guild of wizards embark on thrilling adventures filled with magic.</p>
+      </div>
+      <div class="anime-card">
+        <i class="fas fa-bullseye"></i>
+        <h3>Attack on Titan</h3>
+        <p>Humanity fights for survival against giant man-eating Titans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="anime-section" id="about">
+    <h2><i class="fas fa-info-circle"></i> About AnimeWorld</h2>
+    <p>AnimeWorld is designed to be a calm, relaxing space where anime fans can discover both timeless classics and modern favorites. Whether you’re new to anime or a seasoned fan, you’ll find something to love here.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 AnimeWorld | Made with ❤️</p>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+      } else {
+        navbar.classList.remove("scrolled");
+      }
+    });
+  </script>
+</body>
+</html>
